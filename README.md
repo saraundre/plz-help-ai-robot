@@ -1,45 +1,40 @@
-# Plz Help - AI Robot
+# Plz Help: AI Robot
 
-## Play "Plz Help" - AI Robot
+A 2D puzzle game built in Unity for **Wowie Jam 4.0**, an international game jam with 975 entries. Designed, built and released within the jam deadline by a team of three, it placed **#79 of 975 for simplicity**, in the top 9% of all entries.
 
-You can play "Plz Help" - AI Robot on itch.io by following this link:
+**[Play in the browser on itch.io](https://wassoup.itch.io/plz)** (also available as a Windows download)
 
-[Play "Plz Help" - AI Robot](https://wassoup.itch.io/plz)
+<p align="center">
+  <img src="https://img.itch.zone/aW1nLzk3OTQwNTQucG5n/original/XO9XLa.png" alt="Plz Help: AI Robot" width="320">
+</p>
 
-Visit the itch.io page to experience the game and immerse yourself in the world of AI collaboration!
+## Gameplay
 
-## Overview
+The robot moves on its own and cannot be controlled directly. The player rearranges tiles on the grid to build a path that leads it to its charging port.
 
-Welcome to the official GitHub repository for "Plz Help" - AI Robot, an engaging puzzle game where you collaborate with an AI robot to solve challenges and guide it to the charging ports. This repository serves as the central hub for development, collaboration, and issue tracking for the game. 
-## Game Description
+## Results
 
-"Plz Help" - AI Robot is an immersive game that thrusts players into the world of AI collaboration. In this game, you assume the role of a helpful guide, working alongside an AI robot to navigate a series of increasingly complex levels. Your mission is to assist the robot in reaching its charging ports by providing guidance and solving puzzles.
+Rated by 32 players and ranked against all 975 entries.
 
-## Key Features
+| Category | Rank | Percentile |
+|---|---|---|
+| Simplicity | #79 | Top 9% |
+| Fun | #120 | Top 13% |
+| Sound | #134 | Top 14% |
+| Overall | #215 | Top 23% |
 
-- **AI Collaboration:** Join forces with the AI robot to conquer puzzles and overcome obstacles.
-- **Progressive Challenge:** The game presents a gradual difficulty curve, ensuring an engaging and rewarding experience.
-- **Learn as You Go:** Uncover and master the game mechanics as you advance through the levels.
-- **Immersive Gameplay:** Enjoy a captivating gaming experience complete with stunning visuals and immersive sound design.
+[Full ratings and player feedback](https://itch.io/jam/wowie-jam-4/rate/1664034)
 
-## Getting Started
+## Team
 
-To contribute to the development of "Plz Help" - AI Robot, follow these steps to get started:
+| Member | Role |
+|---|---|
+| Sara Undre | Level design and art |
+| [Napsterfou](https://napsterfou.itch.io) | Project setup and drag-and-drop system |
+| [WasSoup](https://wassoup.itch.io) | Music and release |
 
-1. Clone the repository to your local machine using `git clone`.
-2. Install any necessary dependencies and libraries.
-3. Explore the source code to understand the game's structure and mechanics.
-4. Create a new branch for your contributions.
-5. Make your changes and enhancements.
-6. Thoroughly test your modifications.
-7. Create a pull request to merge your changes into the main branch.
+## Tech
 
-## Issues and Bug Tracking
+Unity 2021.3, C#, 2D Tilemaps, Unity UI event system. Drag-and-drop and pathfinding utilities from Code Monkey's free Unity scripts.
 
-If you encounter any issues, bugs, or have suggestions for improvements, please check the [Issues](https://github.com/yourusername/plz-help-ai-robot/issues) section of this repository. Feel free to open a new issue, and our development team will review it promptly.
-
-## Contributing
-
-We warmly welcome contributions from the community to make "Plz Help" - AI Robot even more enjoyable. Whether it's fixing bugs, introducing new features, improving documentation, or enhancing the overall user experience, your contributions are highly valued. 
-
-Thank you for your interest in "Plz Help" - AI Robot! Join us in making this game an extraordinary experience for players by contributing to its development and assisting our AI companion in navigating its puzzling journey.
+To open the project, add the `WowieJam` folder in Unity Hub and open it with Unity 2021.3.
